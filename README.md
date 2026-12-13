@@ -6,3 +6,6 @@ agilemanifesto.org
 ![Waterfall](https://github.com/Gabryelf/Operative-System-Course/blob/main/documents/images/1710138974843.png)
 
 ![Agile](https://github.com/Gabryelf/Operative-System-Course/blob/main/documents/images/AgileMethods-Image_1.png)
+
+## Ссылка на статью про c++ 
+[habr c++](https://habr.com/ru/companies/otus/articles/701324/)
