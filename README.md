@@ -34,7 +34,7 @@
 
 ## На русском
 
-- **[Учебник React Native на CodeChick — 23 бесплатных урока](https://codechick.io/tutorials/react-native)** — самый системный русскоязычный материал: от установки через Expo до FlatList, навигации, AsyncStorage и мини-проекта «To-Do» с публикацией через EAS. По структуре почти совпадает с тем, что мы с вами разобрали, — удобно давать студентам как теорию.
+- **[Учебник React Native на CodeChick — 23 бесплатных урока](https://codechick.io/tutorials/react-native)** — самый системный русскоязычный материал: от установки через Expo до FlatList, навигации, AsyncStorage и мини-проекта «To-Do» с публикацией через EAS. П
 - **[Подборка из 25 туториалов на ProgLib](https://proglib.io/p/react-native-tutorials)** — более продвинутые статьи: карты, анимации, Redux. Пригодится, когда база освоена.
 - **[Статья на Timeweb о настройке окружения](https://timeweb.com/ru/community/articles/delaem-mobilnoe-prilozhenie-na-react-native-chast-1)** — старая (утилита `react-native init` уже устарела), но подробно описывает грабли при настройке. Читайте только ради раздела «Исправление ошибок», сам процесс создания проекта делайте по Expo-документации.
 
